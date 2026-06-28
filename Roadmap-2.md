@@ -1,3 +1,5 @@
+# API security best practices
+
 - Authentication
   - [ ] Avoid `Basic Authentication`, use standard `JWT`
   - [ ] Do not reinvent the wheel in authentication mechanisms

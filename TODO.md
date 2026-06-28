@@ -1,0 +1,6 @@
+- Web security
+  - Hashing algorithm
+    - [x] MD5 `Message-Digest Algorithm 5`
+    - [x] SHA family `Secure Hash Algorithm`
+    - [x] Bcrypt `Blowfish Crypt`
+    - [x] Scrypt `Secure Crypt` `Sequential Memory-Hard Crypt`
